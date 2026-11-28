@@ -13,7 +13,7 @@
 ## Autres projets
 
 - [**Warranty**](https://github.com/barrage75/WarrantyPilot) : agent IA qui lit les factures, vérifie la garantie et ouvre le dossier chez le fabricant.
-- [**ABYSSE**](https://github.com/barrage75/abysse) : jeu de calcul mental au style arcade, en français et en anglais, avec 6 thèmes de couleur et l'historique détaillé de chaque partie.
+- [**ABYSSE**](https://github.com/barrage75/abysse) : jeu de calcul mental au style arcade, en français et en anglais, avec 6 thèmes de couleur et l'historique détaillé de chaque partie · [Jouer en ligne](https://abysse-one.vercel.app).
 
 <p align="center"><a href="https://github.com/barrage75/abysse"><img src="assets/abysse.gif" alt="Démo du jeu ABYSSE" width="360"></a></p>
 
