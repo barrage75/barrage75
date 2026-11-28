@@ -2,6 +2,14 @@
 
 Étudiant à l'**École 42 Paris**, je construis des projets d'**intelligence artificielle**, surtout pendant des hackathons.
 
+## Projet phare : Solen
+
+[![Vidéo de pitch Solen (anglais)](https://raw.githubusercontent.com/barrage75/solen/main/solen/docs/solen-pitch-en-poster.png)](https://github.com/barrage75/solen/blob/main/solen/docs/solen-pitch-en.mp4)
+
+Solen détecte les arnaques au virement par mail (faux RIB, faux président, domaines sosies) et explique pourquoi. Sur 28 cas rejoués : 26 attaques sur 26 bloquées, 0 fausse alerte.
+
+[▶ Vidéo de pitch (anglais)](https://github.com/barrage75/solen/blob/main/solen/docs/solen-pitch-en.mp4) · [Version française](https://github.com/barrage75/solen/blob/main/solen/docs/solen-pitch-fr.mp4) · [Démo en ligne](https://solen-demo.vercel.app) · [Code](https://github.com/barrage75/solen)
+
 ## Hackathons
 
 | Hackathon | Projet | Ce que fait le projet |
@@ -23,4 +31,6 @@ Python · TypeScript · React · Next.js · FastAPI · PyTorch
 
 ### English
 
-42 Paris student building **AI projects**, mostly during hackathons: [Solen](https://github.com/barrage75/solen) (email scam detection, Finaxys hackathon), [Meetin-OS](https://github.com/Firmirsa/Meetin-OS) (meeting-to-task AI agent, H Company × 42AI hackathon, team project), European AI Championship Paris (image watermark localization), plus [Warranty](https://github.com/barrage75/WarrantyPilot) and [ABYSSE](https://github.com/barrage75/abysse).
+42 Paris student building **AI projects**, mostly during hackathons. Featured: **Solen** — [pitch video](https://github.com/barrage75/solen/blob/main/solen/docs/solen-pitch-en.mp4) · [live demo](https://solen-demo.vercel.app) (26/26 email payment-fraud attacks blocked, 0 false alarms).
+
+Projects: [Solen](https://github.com/barrage75/solen) (email scam detection, Finaxys hackathon), [Meetin-OS](https://github.com/Firmirsa/Meetin-OS) (meeting-to-task AI agent, H Company × 42AI hackathon, team project), European AI Championship Paris (image watermark localization), plus [Warranty](https://github.com/barrage75/WarrantyPilot) and [ABYSSE](https://github.com/barrage75/abysse).
