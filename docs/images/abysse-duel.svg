@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="292" viewBox="0 0 620 292" role="img" aria-labelledby="title description">
+  <title id="title">ABYSSE : lancer un duel</title>
+  <desc id="description">Depuis la bulle Défier un ami, créer une salle ou la rejoindre avec un code, puis jouer les mêmes calculs ou des calculs différents.</desc>
+  <rect x="1" y="1" width="618" height="290" rx="8" fill="#f6f8fa" stroke="#8c959f"/>
+  <path d="M1 41h618" stroke="#8c959f"/>
+  <g fill="none" stroke="#0969da" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M310 108v13H165v14m145-14h145v14m-295-5 5 5 5-5m280 0 5 5 5-5"/>
+    <path d="M165 192v14h290v-14m-145 14v16m-5-5 5 5 5-5"/>
+  </g>
+  <g fill="#fff" stroke="#8c959f">
+    <rect x="138" y="56" width="344" height="52" rx="6"/>
+    <rect x="32" y="138" width="266" height="54" rx="6"/>
+    <rect x="322" y="138" width="266" height="54" rx="6"/>
+    <rect x="107" y="225" width="406" height="51" rx="6"/>
+  </g>
+  <g fill="#24292f" font-family="system-ui, sans-serif" font-size="19" font-weight="600">
+    <text x="24" y="27">ABYSSE : lancer un duel</text>
+    <g text-anchor="middle">
+      <text x="310" y="89">Défier un ami</text>
+      <text x="165" y="172">Créer une salle</text>
+      <text x="455" y="172">Rejoindre avec un code</text>
+      <text x="310" y="257">Mêmes calculs ou calculs différents</text>
+    </g>
+  </g>
+</svg>

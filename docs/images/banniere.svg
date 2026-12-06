@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="126" viewBox="0 0 620 126" role="img" aria-labelledby="title">
+  <title id="title">Profil GitHub de barrage75</title>
+  <rect x="1" y="1" width="618" height="124" rx="8" fill="#f6f8fa" stroke="#8c959f"/>
+  <path d="M1 34h618" stroke="#8c959f"/>
+  <g fill="#24292f" font-family="system-ui, sans-serif">
+    <text x="24" y="23" font-size="14">Profil GitHub</text>
+    <text x="24" y="92" font-size="39" font-weight="700">barrage75</text>
+  </g>
+  <path d="M537 57l-16 13 16 13m32-26 16 13-16 13m-12-33-9 40" fill="none" stroke="#0969da" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
